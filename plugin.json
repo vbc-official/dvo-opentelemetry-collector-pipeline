@@ -1,0 +1,17 @@
+{
+  "name": "dvo-opentelemetry-collector-pipeline",
+  "displayName": "Unified Traces, Metrics, and Logs via OpenTelemetry Collector (Hợp nhất Trace, Metric và Log qua OpenTelemetry Collector)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-opentelemetry-collector-pipeline",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Unified Traces, Metrics, and Logs via OpenTelemetry Collector | Hợp nhất Trace, Metric và Log qua OpenTelemetry Collector - Cấu hình pipeline OpenTelemetry Collector độc lập nhà cung",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-opentelemetry-collector-pipeline (Hợp nhất Trace, Metric và Log qua OpenTelemetry Collector) to my current task",
+    "Validate inputs and checklist for dvo-opentelemetry-collector-pipeline"
+  ]
+}
